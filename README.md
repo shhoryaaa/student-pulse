@@ -42,17 +42,6 @@
 ### 📊 Full Page
 <img src="assets/full.png" alt="Full dashboard" width="100%" />
 
-<table>
-<tr>
-<td width="50%"><img src="assets/kpis.png" alt="KPI cards"/></td>
-<td width="50%"><img src="assets/table.png" alt="Student roster"/></td>
-</tr>
-<tr>
-<td align="center"><sub><b>KPI cards</b> — students · GPA · attendance · risk</sub></td>
-<td align="center"><sub><b>Roster</b> — searchable, sortable, live progress</sub></td>
-</tr>
-</table>
-
 </div>
 
 ---
